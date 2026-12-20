@@ -44,12 +44,12 @@
           highkick_motion: "motion/Technical_Challenge/HighKick/high_kick_17.yaml"
 
       ROBIT_final_project:
-        right_longKick: " "
-        right_middleKick: " "
-        right_shortKick: " "
-        left_longKick: " "
-        left_middelKick: " "
-        left_shortKick: " "
+        right_longKick: "/home/robit/projects/Humanoid-Motion-Teacher/motion/ROBOT2_R_kick1220.yaml"
+        right_middleKick: "/home/robit/projects/Humanoid-Motion-Teacher/motion/ROBOT2_R_middlekick1220.yaml"
+        right_shortKick: "/home/robit/projects/Humanoid-Motion-Teacher/motion/ROBOT2_R_shortkick1220.yaml"
+        left_longKick: "/home/robit/projects/Humanoid-Motion-Teacher/motion/ROBOT2_L_kick1220.yaml"
+        left_middleKick: "/home/robit/projects/Humanoid-Motion-Teacher/motion/ROBOT2_L_middlekick1220.yaml"
+        left_shortKick: "/home/robit/projects/Humanoid-Motion-Teacher/motion/ROBOT2_L_shortkick1220.yaml"
 
 
       EVENT:
