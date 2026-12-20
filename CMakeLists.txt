@@ -55,8 +55,19 @@ install(
   DESTINATION include
 )
 
+# Seed the local configuration once and preserve machine-specific edits.
+set(local_config "${CMAKE_CURRENT_SOURCE_DIR}/config/config.yaml")
+if(NOT EXISTS "${local_config}")
+  configure_file(config/config.yaml.default "${local_config}" COPYONLY)
+endif()
+
 install(
-  DIRECTORY launch config motion
+  FILES "${local_config}"
+  DESTINATION share/${PROJECT_NAME}/config
+)
+
+install(
+  DIRECTORY launch motion
   DESTINATION share/${PROJECT_NAME}
 )
 
