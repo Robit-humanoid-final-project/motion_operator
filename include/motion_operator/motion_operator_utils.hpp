@@ -57,8 +57,13 @@ struct MotionPaths
   std::string highkick_motionAddr;
 
   // ROBIT_final_project
-  std::string PowerFullyKick;
-
+  std::string right_longKick;
+  std::string right_middleKick;
+  std::string right_shortKick;
+  std::string left_longKick;
+  std::string left_middleKick;
+  std::string left_shortKick;
+  
   // EVENT
   std::string EVENT_motion1Addr;
   std::string EVENT_motion2Addr;

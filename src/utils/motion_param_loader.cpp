@@ -45,7 +45,13 @@ void MotionOperatorNode::declare_parameters()
   declare_parameter<std::string>(
     "motions.Technical_Challenge.High_kick.highkick_motion", "");
 
-  declare_parameter<std::string>("motions.ROBIT_final_project.PowerFullyKick", "");
+  //ROBIT final project 
+  declare_parameter<std::string>("motions.ROBIT_final_project.right_longKick", "");
+  declare_parameter<std::string>("motions.ROBIT_final_project.right_middleKick", "");
+  declare_parameter<std::string>("motions.ROBIT_final_project.right_shortKick", "");
+  declare_parameter<std::string>("motions.ROBIT_final_project.left_longKick", "");
+  declare_parameter<std::string>("motions.ROBIT_final_project.left_middleKick", "");
+  declare_parameter<std::string>("motions.ROBIT_final_project.left_shortKick", "");
 
   declare_parameter<std::string>("motions.EVENT.EVENT_motion1Addr", "");
   declare_parameter<std::string>("motions.EVENT.EVENT_motion2Addr", "");
@@ -121,9 +127,27 @@ void MotionOperatorNode::load_parameters()
     get_parameter(
     "motions.Technical_Challenge.High_kick.highkick_motion").as_string();
 
-  motion_paths_.PowerFullyKick =
+
+  // ROBIT final project motion
+  motion_paths_.right_longKick =
     get_parameter(
-    "motions.ROBIT_final_project.PowerFullyKick").as_string();
+    "motions.ROBIT_final_project.right_longKick").as_string();
+  motion_paths_.right_middleKick =
+    get_parameter(
+    "motions.ROBIT_final_project.right_middleKick").as_string();
+  motion_paths_.right_shortKick =
+    get_parameter(
+    "motions.ROBIT_final_project.right_shortKick").as_string();
+  motion_paths_.left_longKick =
+    get_parameter(
+    "motions.ROBIT_final_project.left_longKick").as_string();
+  motion_paths_.left_middleKick =
+    get_parameter(
+    "motions.ROBIT_final_project.left_middleKick").as_string();
+  motion_paths_.left_shortKick =
+    get_parameter(
+    "motions.ROBIT_final_project.left_shortKick").as_string(); 
+
 
   motion_paths_.EVENT_motion1Addr =
     get_parameter("motions.EVENT.EVENT_motion1Addr").as_string();

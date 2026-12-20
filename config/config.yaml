@@ -44,7 +44,12 @@
           highkick_motion: "motion/Technical_Challenge/HighKick/high_kick_17.yaml"
 
       ROBIT_final_project:
-        PowerFullyKick: " "
+        right_longKick: " "
+        right_middleKick: " "
+        right_shortKick: " "
+        left_longKick: " "
+        left_middelKick: " "
+        left_shortKick: " "
 
 
       EVENT:

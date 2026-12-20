@@ -47,7 +47,18 @@ namespace motion_operator
 
         // ---- ROBIT_final_project
         case 1:
-            return resolve_package_path(motion_paths_.PowerFullyKick);
+            return resolve_package_path(motion_paths_.right_longKick);
+        case 2:
+            return resolve_package_path(motion_paths_.right_middleKick);
+        case 3:
+            return resolve_package_path(motion_paths_.right_shortKick);
+
+        case 4:
+            return resolve_package_path(motion_paths_.left_longKick);
+        case 5:
+            return resolve_package_path(motion_paths_.left_middleKick);
+        case 6:
+            return resolve_package_path(motion_paths_.left_shortKick);
 
         // ---- EVENT ----
         case 101:
